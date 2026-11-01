@@ -6,9 +6,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 Machine-checked (Lean 4 + Mathlib) formalisation of the theoretical content of
-[**`gbfs-od-reconstruction`**](https://github.com/cycling-data-lab/gbfs-od-reconstruction) (Fossé–Pallares, *Standard
-compliance bounds origin–destination identifiability in GBFS bike-sharing feeds*) — the
-companion proof artifact to that manuscript, living alongside it in `cycling-data-lab`:
+the manuscript **`gbfs-od-reconstruction`** (Fossé–Pallares, *Standard compliance bounds
+origin–destination identifiability in GBFS bike-sharing feeds*, in preparation, not yet
+public); this repository is its companion proof artifact:
 
 - **Bound 1** — the persistence bottleneck: *identifier rotation switches off the only
   channel that can resolve the OD interior* (`OdLean/Basic.lean`).
@@ -26,7 +26,7 @@ All are formalised **with zero `sorry`**, depending only on the three standard L
 The formalisation certifies the **deductive content** of each result — the algebra and the
 deterministic consequences — taking the genuinely analytic / statistical inputs as explicit
 hypotheses (as the paper does). The map to the manuscript (`paper.tex` / `paper_si.tex` in
-[`gbfs-od-reconstruction`](https://github.com/cycling-data-lab/gbfs-od-reconstruction)):
+`gbfs-od-reconstruction`):
 
 | Manuscript result | Lean file | Key theorem(s) |
 |---|---|---|
@@ -249,9 +249,9 @@ Toolchain: Lean `v4.31.0` (see `lean-toolchain`), Mathlib pinned in `lake-manife
 
 ## Siblings
 
-- [`gbfs-od-reconstruction`](https://github.com/cycling-data-lab/gbfs-od-reconstruction) — **the manuscript this verifies**
+- `gbfs-od-reconstruction` (in preparation, not yet public) — **the manuscript this verifies**
   (paper + experiments d01–d14); this repo is its formal-proof companion.
-- [`structural-bounds-framework`](https://github.com/cycling-data-lab/structural-bounds-framework) — the SBF manuscript,
+- `structural-bounds-framework` (in preparation) — the SBF manuscript,
   whose Theorem 1 is formalised in `sbf-lean`.
 - [`sbf-lean`](https://github.com/cycling-data-lab/sbf-lean) — the same finite-algebra-core
   formalisation style applied to the structural-bounds-framework universal spectral lower
